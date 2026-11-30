@@ -12,7 +12,7 @@ from data_cleaning import clean_dataframe
 import analysis
 import charts
 
-DEFAULT_DATA_PATH = "APL_Logistics_cleaned.csv"
+DEFAULT_DATA_PATH = "APL_Logistics_cleaned.csv.gz"
 
 st.set_page_config(
     page_title="APL Logistics - Profitability Dashboard",
