@@ -8,6 +8,12 @@ Not all customers are equally profitable, and high sales don't always mean high 
 
 The work covers data cleaning, exploratory analysis, and a full interactive dashboard, backed by a research paper and an executive summary.
 
+## Related links
+
+- Research Paper: https://drive.google.com/file/d/1fhgxmFp43ga1lwKHl_89wz4Qx-ghiSZJ/view?usp=sharing
+- Executive Summary: https://drive.google.com/file/d/1hOkQxnjIQ3U4FXBq-_13HuJuFRwJiF81/view?usp=sharing
+- Live Dashboard: https://apl-logistics-interactive-dashboard.streamlit.app/ 
+
 ## Features
 
 - **Data Quality panel** - runs automatically on every file load, flags (never drops) duplicate-looking columns, and fixes common issues like shifted addresses and missing names
@@ -77,8 +83,3 @@ The dashboard works with an order-level supply chain dataset covering customer, 
 Business Analyst Intern
 Munich, Germany
 
-## Related links
-
-- Research Paper: https://drive.google.com/file/d/1fhgxmFp43ga1lwKHl_89wz4Qx-ghiSZJ/view?usp=sharing
-- Executive Summary: https://drive.google.com/file/d/1hOkQxnjIQ3U4FXBq-_13HuJuFRwJiF81/view?usp=sharing
-- Live Dashboard: https://apl-logistics-interactive-dashboard.streamlit.app/ 
