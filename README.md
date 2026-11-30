@@ -51,8 +51,8 @@ requirements.txt     - Python dependencies
 
 ```bash
 # 1. Clone the repo
-git clone <your-repo-url>
-cd <your-repo-folder>
+git clone https://github.com/Srijoni2301/apl-logistics-dashboard
+cd apl-logistics-dashboard
 
 # 2. Create a virtual environment (optional but recommended)
 python3 -m venv venv
