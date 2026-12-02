@@ -12,7 +12,8 @@ The work covers data cleaning, exploratory analysis, and a full interactive dash
 
 - Research Paper: https://drive.google.com/file/d/1fhgxmFp43ga1lwKHl_89wz4Qx-ghiSZJ/view?usp=sharing
 - Executive Summary: https://drive.google.com/file/d/1hOkQxnjIQ3U4FXBq-_13HuJuFRwJiF81/view?usp=sharing
-- Live Dashboard: https://apl-logistics-interactive-dashboard.streamlit.app/ 
+- Live Dashboard: https://apl-logistics-interactive-dashboard.streamlit.app/
+- Project Explanation Video: https://youtu.be/6SRJqayXElI 
 
 ## Features
 
